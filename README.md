@@ -1,42 +1,53 @@
-[![Krisztonn. A voice waveform flows into a typing cursor.](assets/krisztonn.svg)](https://krisztonn.tech)
+<a href="https://krisztonn.tech">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 862px)" srcset="assets/identity/compact.svg">
+    <img src="assets/identity/masthead.svg" width="100%" alt="Ryan Krisztonn E. Yana · Cebu, Philippines">
+  </picture>
+</a>
 
-I’m **Ryan Krisztonn E. Yana**, an AI engineer and software developer in Cebu, Philippines. I studied computer science and build native Mac apps that run AI locally.
+I’m an **AI engineer** in Cebu, Philippines. I build native Mac apps, local AI tools, and the occasional **subscription killer**.
 
-My favorite kind of shortcut lets me stay in the middle of a thought. That’s why I built a way to dictate a sentence right where I’m typing and hear it read back, even offline.
+<img src="assets/identity/work.svg" width="218" alt="Selected work">
 
-## Selected work
+<p>
+  <a href="https://krisztonn.tech/projects#breve"><picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 862px)" srcset="assets/projects/breve-small.png">
+    <img align="left" src="assets/projects/breve.png" alt="Breve app icon">
+  </picture></a>
+  <strong><a href="https://krisztonn.tech/projects#breve">Breve ↗</a></strong><br>
+  <code>SwiftUI</code> <code>Whisper</code> <code>Kokoro</code><br>
+  On-device dictation and text-to-speech for macOS.
+</p>
 
-### [Breve ↗](https://krisztonn.tech/projects#breve) · On-device speech
+<p>
+  <a href="https://krisztonn.tech/projects#orbis"><picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 862px)" srcset="assets/projects/orbis-small.png">
+    <img align="left" src="assets/projects/orbis.png" alt="Orbis app icon">
+  </picture></a>
+  <strong><a href="https://krisztonn.tech/projects#orbis">Orbis ↗</a></strong><br>
+  <code>AppKit</code> <code>Core Audio</code><br>
+  Per-app volume, clipboard history, window controls, and system stats in the Mac menu bar.
+</p>
 
-Press a shortcut, speak, and your words land in the field you started in. Apple Speech handles live dictation, with an optional second pass through Whisper for corrections. Kokoro reads the text back. Both your voice and your writing stay on your Mac.
+<p>
+  <a href="https://krisztonn.tech/projects#typhoon"><picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 862px)" srcset="assets/projects/hybrid-small.svg">
+    <img align="left" src="assets/projects/hybrid.svg" alt="Typhoon symbol">
+  </picture></a>
+  <strong><a href="https://krisztonn.tech/projects#typhoon">Hybrid Model ↗</a></strong><br>
+  <code>Python</code> <code>RoBERTa</code> <code>VADER</code><br>
+  Classifies panic in 2.7M multilingual tweets from Super Typhoon Yolanda. Presented at ICCLL 2026 in Seoul.
+</p>
 
-### [Orbis ↗](https://krisztonn.tech/projects#orbis) · One menu bar panel
+<img src="assets/identity/tools.svg" width="218" alt="Tech stack">
 
-I wanted to turn down one app without touching the volume of a call. Orbis uses Core Audio for per-app volume and puts those controls alongside clipboard history, system monitoring, and window management in a SwiftUI panel.
+<picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 970px)" srcset="assets/stack/compact.svg">
+  <img src="assets/stack/grid.svg" alt="Native and AI — Swift, Python, Hugging Face. Languages — TypeScript, JavaScript, Java, C#, C. Web — React, Node.js, Tailwind CSS, Vite. Data and tools — SQLite, MySQL, Git, GitHub.">
+</picture>
 
-### [Typhoon panic classification ↗](https://krisztonn.tech/projects#typhoon) · Machine learning research
-
-For my thesis, I combined RoBERTa and VADER to study signs of panic in **2.7 million multilingual tweets** across nine provinces during Super Typhoon Yolanda.
-
-The hardest part was interpreting the silence. Panic-related posts dropped when communications went down. A quieter feed could mean people had lost their connection. I presented this work at ICCLL 2026 in Seoul.
-
-## What I work with
-
-| Area | Technologies |
-| :--- | :--- |
-| **Native macOS** | Swift · SwiftUI · AppKit · Core Audio · Apple Speech |
-| **Local AI** | Python · Whisper · whisper.cpp · Kokoro · Core ML |
-| **Language models** | Hugging Face · RoBERTa · LoRA / PEFT · MarianMT · VADER |
-| Web | TypeScript · JavaScript · React · Node.js · Tailwind CSS · Vite |
-| Data & tools | SQLite · MySQL · Git · GitHub |
-| Other languages | Java · C# · C |
-
-## Before the code
-
-My dad gave me a Nintendo 3DS and a PSP. Once I got a PC, I started making my own Blender intros, video edits, and channel graphics.
-
-I also managed an online community of 2,000+ people and played varsity football. Ask me about cars or hardware and I’ll probably end up researching the answer long after the conversation ends.
-
-[More about me](https://krisztonn.tech/about) · [Experience](https://krisztonn.tech/experience) · [All projects](https://krisztonn.tech/projects)
-
-Working on local AI or a Mac utility you wish existed? [Email me at krisztonn@gmail.com](mailto:krisztonn@gmail.com).
+<p>
+  <a href="https://krisztonn.tech"><img src="assets/identity/portfolio.svg" width="16" align="middle" alt=""> Portfolio</a> 
+  <a href="https://krisztonn.tech/projects"><img src="assets/identity/projects.svg" width="16" align="middle" alt=""> Projects</a> 
+  <a href="mailto:krisztonn@gmail.com"><img src="assets/identity/email.svg" width="16" align="middle" alt=""> Email</a>
+</p>
